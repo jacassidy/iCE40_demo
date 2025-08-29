@@ -1,0 +1,16 @@
+#Start recording tcl command: 8/29/2025 10:22:56
+#Project Location: C:/Users/jacassidy/my_designs/iCE40_demo; Project name: iCE40_demo
+prj_create -name "iCE40_demo" -impl "impl_1" -dev iCE40UP5K-SG48I -performance "High-Performance_1.2V" -synthesis "lse"
+prj_save 
+prj_add_source "C:/Users/jacassidy/my_designs/iCE40_demo/source/impl_1/top.sv"
+prj_run Synthesis -impl impl_1
+prj_add_source "C:/Users/jacassidy/my_designs/iCE40_demo/testing.pdc"
+prj_enable_source "C:/Users/jacassidy/my_designs/iCE40_demo/testing.pdc"
+prj_run PAR -impl impl_1
+prj_run Synthesis -impl impl_1
+prj_run Synthesis -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+#Stop recording: 8/29/2025 11:20:25
